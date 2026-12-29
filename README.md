@@ -15,6 +15,11 @@ C#과 다른 점을 중심으로, 단계마다 작은 코드를 직접 써 보�
 - [ ] 6. 예외
 - [ ] 7. 어노테이션
 
+### 복습과 연습
+
+- [x] static과 추상 클래스: [Step6Character](src/Step6Character.java)
+- [x] 별 찍기(Scanner, 이중 반복문): [StarTest](src/StarTest.java)
+
 ### 스프링 기본
 
 - [ ] 시작 전

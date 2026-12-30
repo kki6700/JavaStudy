@@ -11,14 +11,15 @@ C#과 다른 점을 중심으로, 단계마다 작은 코드를 직접 써 보�
 - [x] 2. getter / setter: [Monster](src/Monster.java), [Step2Monster](src/Step2Monster.java)
 - [x] 3. 상속과 인터페이스: [Slime](src/Slime.java), [Attackable](src/Attackable.java)
 - [x] 4. 컬렉션(개수 세기): [Step4Count](src/Step4Count.java)
-- [x] 5. 람다와 스트림
-- [ ] 6. 예외
+- [x] 5. 람다와 스트림: [Step5Stream](src/Step5Stream.java)
+- [x] 6. 예외
 - [ ] 7. 어노테이션
 
 ### 복습과 연습
 
 - [x] static과 추상 클래스: [Step6Character](src/Step6Character.java)
 - [x] 별 찍기(Scanner, 이중 반복문): [StarTest](src/StarTest.java)
+- [ ] 킹슬라임 턴제 전투(enum, 캡슐화, 특성 부품으로 리팩토링 중): [battle](src/battle)
 
 ### 스프링 기본
 

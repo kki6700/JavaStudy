@@ -6,7 +6,7 @@ public class Regen implements Trait{
     public  Regen(int amount) {this.amount = amount;}
     
     @Override
-    public  int healPerturn() { return  amount;}
+    public  int healPerTurn() { return  amount;}
     
     
 }

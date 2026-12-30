@@ -11,7 +11,7 @@ C#과 다른 점을 중심으로, 단계마다 작은 코드를 직접 써 보�
 - [x] 2. getter / setter: [Monster](src/Monster.java), [Step2Monster](src/Step2Monster.java)
 - [x] 3. 상속과 인터페이스: [Slime](src/Slime.java), [Attackable](src/Attackable.java)
 - [x] 4. 컬렉션(개수 세기): [Step4Count](src/Step4Count.java)
-- [ ] 5. 람다와 스트림
+- [x] 5. 람다와 스트림
 - [ ] 6. 예외
 - [ ] 7. 어노테이션
 
